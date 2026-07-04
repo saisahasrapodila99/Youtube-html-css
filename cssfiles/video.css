@@ -70,4 +70,13 @@
             border-radius: 2px;
 
          }
+
+         @media(max-width:768px){
+            .video-info-grid{
+               grid-template-columns: 1fr;
+            }
+            
+         }
+        
+
         
